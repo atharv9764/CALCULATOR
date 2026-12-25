@@ -22,7 +22,7 @@ This is a modern and interactive calculator developed using **HTML, CSS, and Jav
 - JavaScript
 
 ### 🌐 Live Demo
-[Click Here to Use My Calculator](https://atharv9764.github.io/Calculator/)
+[Click Here to Use My Calculator](https://atharv9764.github.io/CALCULATOR/)
 
 ### 👨‍💻 Developer
 **Atharv Bhomle**
